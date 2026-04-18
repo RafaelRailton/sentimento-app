@@ -46,12 +46,12 @@ mlflow.set_experiment("analise-sentimento")
 # ════════════════════════════════════════════════════════════════════════════
 # MUDE ESTES PARÂMETROS A CADA EXPERIMENTO
 # ════════════════════════════════════════════════════════════════════════════
-MAX_FEATURES = 5000     # Quantas palavras/termos o TF-IDF vai considerar
+MAX_FEATURES = 10000     # Quantas palavras/termos o TF-IDF vai considerar
 NGRAM_MAX    = 2        # 1 = unigramas | 2 = uni + bigramas
-C            = 1.0      # Parâmetro de regularização da Regressão Logística
+C            = 10.0      # Parâmetro de regularização da Regressão Logística
                         # C pequeno = mais regularização (modelo simples)
                         # C grande  = menos regularização (modelo complexo)
-RUN_NAME     = "exp-2-bigramas"   # MUDE a cada run para identificar no DagsHub!
+RUN_NAME     = "exp-3-vocab-largo"   # MUDE a cada run para identificar no DagsHub!
 # ════════════════════════════════════════════════════════════════════════════
 
 
